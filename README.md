@@ -26,10 +26,10 @@ Assurez-vous d'avoir [SWI-Prolog](https://www.swi-prolog.org/) et [Python](https
 ### Instructions
 
 1.  Clonez ce dépôt Git sur votre machine :
-    `git clone https://github.com/votre-nom-utilisateur/projet-ia-prolog.git`
+    `git clone https://github.com/niaina11/Prolog_ia.git`
 
 2.  Accédez au dossier du projet :
-    `cd projet-ia-prolog`
+    `cd Projey_ia`
 
 3.  Installez les dépendances Python requises :
     `pip install Flask pyswip`
